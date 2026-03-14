@@ -1,0 +1,5 @@
+{
+  "name": "ai-pm-prd",
+  "description": "Help AI PM quickly create a one-page PRD for vibe coding projects",
+  "model": "sonnet"
+}

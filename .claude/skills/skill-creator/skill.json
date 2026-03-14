@@ -1,0 +1,7 @@
+{
+  "name": "skill-creator",
+  "description": "Help users create new Claude Code skills",
+  "model": "sonnet",
+  "context_window": 128000,
+  "max_tokens": 4096
+}
